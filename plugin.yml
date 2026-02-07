@@ -1,0 +1,16 @@
+name: YoutubeTutorial
+version: 1.0.0
+main: Tutorial\Main
+api: 5.0.0
+author: Mellooh_
+description: a Plugin tutorial for Youtube
+
+commands:
+  hello:
+    description: hello command
+    permission: hello.use
+
+permissions:
+  hello.use:
+    description: permession hello command
+    default: true
