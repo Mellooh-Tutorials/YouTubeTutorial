@@ -1,0 +1,5 @@
+command-message: "Hello {player}!"
+
+join-message: "{player} joined to the server!"
+
+no-permission: "You do not have permission to use this command."
